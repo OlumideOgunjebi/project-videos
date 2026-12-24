@@ -7,6 +7,8 @@ pages = [
      [("exam-timetabling-csp", None)], ""),
     ("mongoledger", "MongoLedger: Tamper Evidence for MongoDB", "mongoledger",
      [("mongoledger", None)], ""),
+    ("mongoledger-proposal", "MongoLedger: Proposal Presentation", "mongoledger-proposal",
+     [("mongoledger-proposal", None)], ""),
     ("currency-converter", "Real-Time Multi-Source Currency Converter", "currency-converter",
      [("currency-converter", None)], ""),
     ("security-check", "Email and Domain Security Check Website", "security-check",

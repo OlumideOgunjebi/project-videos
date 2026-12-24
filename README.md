@@ -4,6 +4,7 @@ Presentation and demo videos by Olumide Ogunjebi, published at https://olumideog
 
 - [Exam Timetabling as a Constraint Satisfaction Problem](https://olumideogunjebi.github.io/project-videos/exam-timetabling.html)
 - [MongoLedger: Tamper Evidence for MongoDB](https://olumideogunjebi.github.io/project-videos/mongoledger.html)
+- [MongoLedger: Proposal Presentation](https://olumideogunjebi.github.io/project-videos/mongoledger-proposal.html)
 - [Real-Time Multi-Source Currency Converter](https://olumideogunjebi.github.io/project-videos/currency-converter.html)
 - [Email and Domain Security Check Website](https://olumideogunjebi.github.io/project-videos/security-check.html)
 - [ftree26: Directory-Tree Utility in C](https://olumideogunjebi.github.io/project-videos/ftree26.html)
